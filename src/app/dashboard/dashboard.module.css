@@ -1,0 +1,18 @@
+.bg {
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    color: white;
+    height: 100vh;
+    font-size: 50pt;
+}
+
+.imgs {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+}
